@@ -23,11 +23,11 @@
     "react-dom": ">=18.0.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.28.3",
+    "@babel/cli": "^8.1.4",
     "@babel/preset-env": "^7.28.5",
     "@babel/preset-react": "^7.28.5",
     "autoprefixer": "^10.4.14",
-    "postcss": "^8.5.32",
-    "tailwindcss": "^3.3.3"
+    "postcss": "^8.5.33",
+    "tailwindcss": "^4.3.5"
   }
 }
