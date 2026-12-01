@@ -5,7 +5,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | Skill | Version | Last Updated |
 |-------|---------|--------------|
 | ab-testing | 2.0.0 | 2026-05-05 |
-| ad-creative | 2.8.0 | 2026-07-14 |
+| ad-creative | 2.8.1 | 2026-11-12 |
 | ai-seo | 2.2.0 | 2026-07-09 |
 | analytics | 2.0.1 | 2026-07-22 |
 | aso | 2.0.0 | 2026-05-05 |
@@ -24,7 +24,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | directory-submissions | 2.0.0 | 2026-05-05 |
 | emails | 2.0.0 | 2026-05-05 |
 | free-tools | 2.0.0 | 2026-05-05 |
-| image | 2.0.1 | 2026-05-18 |
+| image | 2.0.2 | 2026-11-12 |
 | influencer-marketing | 1.0.0 | 2026-07-15 |
 | launch | 2.0.1 | 2026-06-16 |
 | lead-magnets | 2.0.0 | 2026-05-05 |
@@ -51,8 +51,8 @@ Current versions of all skills. Agents can compare against local versions to che
 | signup | 2.0.0 | 2026-05-05 |
 | site-architecture | 2.0.0 | 2026-05-05 |
 | sms | 1.0.0 | 2026-05-21 |
-| social | 2.2.0 | 2026-07-09 |
-| video | 2.1.0 | 2026-07-14 |
+| social | 2.2.1 | 2026-11-12 |
+| video | 2.1.1 | 2026-11-12 |
 
 ## Recent Changes
 
@@ -60,6 +60,17 @@ Current versions of all skills. Agents can compare against local versions to che
 
 - Added `tools/clis/graphify.js` — a zero-dependency local CLI that turns CSV/JSON data into SVG charts (bar, line, pie, sparkline), with grouped/multi-series support via `--series`, light/dark themes, and custom color palettes. Unlike the other CLIs it wraps no external API — no account or credentials needed. New `tools/integrations/graphify.md` guide, new "Data Visualization" category in `tools/REGISTRY.md`.
 - Added `tools/integrations/flick.md` for Flick (flick.social) — Instagram/TikTok hashtag research, tracking, scheduling, and AI captions. No public developer API, so this is a documentation-only entry (like `sparktoro`) guiding agents through the web app rather than a CLI/API wrapper. Added to the `Social Media` category in `tools/REGISTRY.md`.
+### 2.10.3 (2026-11-13)
+
+- **Whisper** (tools only, no skill changes): OpenAI's open-source speech-to-text model now lives in `apps/whisper/` (imported from openai/whisper at `8609812`, MIT, unmodified). New integration guide `tools/integrations/whisper.md` covers install, model choice, captions, translation and voice-of-customer workflows, plus a REGISTRY entry.
+
+### 2.10.2 (2026-11-13)
+
+- **AppFlowy** (tools only, no skill changes): the AppFlowy source now lives in `apps/appflowy/` (imported from AppFlowy-IO/AppFlowy at `8fcee27`, AGPL-3.0, unmodified). New zero-dependency `tools/clis/appflowy.js` works as a CLI and as a stdio MCP server (`appflowy.js mcp`) for AppFlowy Cloud: list workspaces and the page tree, create, append to, rename and trash pages, and list, read and add database rows. New integration guide `tools/integrations/appflowy.md` and REGISTRY entries.
+
+### 2.10.1 (2026-11-12)
+
+- **ad-creative** (2.8.0 → 2.8.1), **video** (2.1.0 → 2.1.1), **image** (2.0.1 → 2.0.2), **social** (2.2.0 → 2.2.1): point to **Open Higgsfield AI**, an open-source (MIT) studio for generating images and videos from many models behind one Kie.ai key. The app now lives in `apps/open-higgsfield-ai/` (imported from Autom8AI/open-higgsfield-ai, with a Tailwind build fix and the API-key screen corrected to name Kie.ai). New integration guide `tools/integrations/open-higgsfield-ai.md` and a REGISTRY entry.
 
 ### 2.10.0 (2026-07-22)
 

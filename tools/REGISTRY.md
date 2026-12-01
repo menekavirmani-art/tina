@@ -73,6 +73,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | linkedin-ads | Ads | ✓ | - | [✓](clis/linkedin-ads.js) | - | [linkedin-ads.md](integrations/linkedin-ads.md) |
 | tiktok-ads | Ads | ✓ | - | [✓](clis/tiktok-ads.js) | ✓ | [tiktok-ads.md](integrations/tiktok-ads.md) |
 | zapier | Automation | ✓ | ✓ | [✓](clis/zapier.js) | ✓ | [zapier.md](integrations/zapier.md) |
+| n8n | Automation | ✓ | ✓ | ✓ | - | [n8n.md](integrations/n8n.md) |
 | hotjar | CRO | ✓ | - | [✓](clis/hotjar.js) | - | [hotjar.md](integrations/hotjar.md) |
 | optimizely | A/B Testing | ✓ | - | [✓](clis/optimizely.js) | ✓ | [optimizely.md](integrations/optimizely.md) |
 | calendly | Scheduling | ✓ | - | [✓](clis/calendly.js) | - | [calendly.md](integrations/calendly.md) |
@@ -95,6 +96,9 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | wistia | Video | ✓ | - | [✓](clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
 | heygen | Video | ✓ | ✓ | - | ✓ | [heygen.md](integrations/heygen.md) |
 | hyperframes | Video | - | - | ✓ | ✓ | [hyperframes.md](integrations/hyperframes.md) |
+| open-higgsfield-ai | Video | - | - | - | - | [open-higgsfield-ai.md](integrations/open-higgsfield-ai.md) |
+| whisper | Transcription | - | - | ✓ | ✓ | [whisper.md](integrations/whisper.md) |
+| appflowy | Workspace & Docs | ✓ | ✓ | [✓](clis/appflowy.js) | - | [appflowy.md](integrations/appflowy.md) |
 | trustpilot | Reviews | ✓ | - | [✓](clis/trustpilot.js) | - | [trustpilot.md](integrations/trustpilot.md) |
 | g2 | Reviews | ✓ | - | [✓](clis/g2.js) | - | [g2.md](integrations/g2.md) |
 | onesignal | Push | ✓ | - | [✓](clis/onesignal.js) | ✓ | [onesignal.md](integrations/onesignal.md) |
@@ -239,8 +243,9 @@ Workflow automation and integration platforms.
 | Tool | Best For | MCP Available |
 |------|----------|:-------------:|
 | **zapier** | No-code integrations + SDK for 8,000+ apps | ✓ |
+| **n8n** | Self-hosted workflow automation, custom nodes | ✓ |
 
-**Agent recommendation**: Zapier SDK for agents that need to interact with any app directly. Zaps for always-on automations.
+**Agent recommendation**: Zapier SDK for agents that need to interact with any app directly. Zaps for always-on automations. n8n for self-hosted/customizable workflows or when agents need direct MCP access to a running instance.
 
 ### CRO & A/B Testing
 
@@ -304,6 +309,7 @@ Video hosting, creation, and AI generation.
 | **wistia** | Video hosting, marketing analytics | Best for marketing video hosting |
 | **heygen** | AI avatars, talking-head videos | MCP server available |
 | **hyperframes** | Programmatic video from HTML/CSS | Open source, agent-native |
+| **open-higgsfield-ai** | Multi-model image + video generation studio | Open source UI, in `apps/`; uses a Kie.ai key |
 
 **Agent recommendation**: HeyGen for AI avatar videos (MCP-enabled). Hyperframes for templated, data-driven video from code. Wistia for hosting and analytics.
 
@@ -537,6 +543,7 @@ These tools have Model Context Protocol servers available, enabling direct agent
 - **google-ads** - Ad campaign management
 - **resend** - Transactional email sending
 - **zapier** - Workflow automation + SDK for 8,000+ app integrations
+- **n8n** - Self-hostable workflow automation, custom nodes
 - **zoominfo** - B2B contacts and intent data
 - **clay** - Data enrichment and outbound automation
 - **supermetrics** - Cross-platform marketing data
@@ -557,6 +564,21 @@ Turn campaign data into charts for reports, dashboards, and decks.
 | **graphify** | Bar, line, pie, and sparkline SVG charts from CSV/JSON | Zero-dependency CLI, no API key or account needed |
 
 **Agent recommendation**: Use graphify to render any CLI/API tool's tabular output (spend by channel, traffic trends, funnel breakdowns) straight into an SVG chart for a report — no external charting service required.
+### Transcription
+
+Speech-to-text for interviews, calls, podcasts and video captions.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **whisper** | Local transcription, captions, translation | Open source (MIT), in `apps/`; runs offline, no API key |
+
+### Workspace & Docs
+
+Docs, wikis, and databases for plans, briefs, and content calendars.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **appflowy** | Self-hostable docs + databases (Notion alternative) | Open source (AGPL-3.0), source in `apps/`; MCP server via `clis/appflowy.js mcp` |
 
 ### Composio Integration
 
