@@ -98,6 +98,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | claude-eyes | Video | - | - | ✓ | - | [claude-eyes.md](integrations/claude-eyes.md) |
 | local-voicemode-llm | Voice | ✓ | - | ✓ | - | [local-voicemode-llm.md](integrations/local-voicemode-llm.md) |
 | hyperframes | Video | - | - | ✓ | ✓ | [hyperframes.md](integrations/hyperframes.md) |
+| remotion | Video | ✓ | - | ✓ | ✓ | [remotion.md](integrations/remotion.md) |
 | open-higgsfield-ai | Video | - | - | - | - | [open-higgsfield-ai.md](integrations/open-higgsfield-ai.md) |
 | whisper | Transcription | - | - | ✓ | ✓ | [whisper.md](integrations/whisper.md) |
 | appflowy | Workspace & Docs | ✓ | ✓ | [✓](clis/appflowy.js) | - | [appflowy.md](integrations/appflowy.md) |
@@ -313,6 +314,7 @@ Video hosting, creation, and AI generation.
 | **claude-eyes** | Video understanding: index, search, measure editing style | Open source, runs locally |
 | **local-voicemode-llm** | Local voiceover (TTS) and transcription for agents | Open source, CPU-only, OpenAI-compatible endpoints |
 | **hyperframes** | Programmatic video from HTML/CSS | Open source, agent-native |
+| **remotion** | Programmatic video from React | Source-available; paid license above 3 employees |
 | **open-higgsfield-ai** | Multi-model image + video generation studio | Open source UI, in `apps/`; uses a Kie.ai key |
 
 **Agent recommendation**: HeyGen for AI avatar videos (MCP-enabled). Hyperframes for templated, data-driven video from code. Wistia for hosting and analytics.

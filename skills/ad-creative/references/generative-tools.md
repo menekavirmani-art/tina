@@ -491,7 +491,7 @@ For templated, data-driven video ads at scale, Remotion is the best option. Unli
 **Best for:** Templated ad variations, personalized video, brand-consistent production
 **Stack:** React + TypeScript
 **Pricing:** Free for individuals/small teams; commercial license required for 4+ employees
-**Docs:** [remotion.dev](https://www.remotion.dev/)
+**Docs:** [remotion.dev](https://www.remotion.dev/). Tested setup and a static-ads-to-captioned-Reel template: [remotion.md](../../../tools/integrations/remotion.md)
 
 ### Why Remotion for Ads
 
