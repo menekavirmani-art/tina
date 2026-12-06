@@ -95,6 +95,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | flick | Social | - | - | - | - | [flick.md](integrations/flick.md) |
 | wistia | Video | ✓ | - | [✓](clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
 | heygen | Video | ✓ | ✓ | - | ✓ | [heygen.md](integrations/heygen.md) |
+| claude-eyes | Video | - | - | ✓ | - | [claude-eyes.md](integrations/claude-eyes.md) |
 | hyperframes | Video | - | - | ✓ | ✓ | [hyperframes.md](integrations/hyperframes.md) |
 | open-higgsfield-ai | Video | - | - | - | - | [open-higgsfield-ai.md](integrations/open-higgsfield-ai.md) |
 | whisper | Transcription | - | - | ✓ | ✓ | [whisper.md](integrations/whisper.md) |
@@ -308,6 +309,7 @@ Video hosting, creation, and AI generation.
 |------|----------|-------|
 | **wistia** | Video hosting, marketing analytics | Best for marketing video hosting |
 | **heygen** | AI avatars, talking-head videos | MCP server available |
+| **claude-eyes** | Video understanding: index, search, measure editing style | Open source, runs locally |
 | **hyperframes** | Programmatic video from HTML/CSS | Open source, agent-native |
 | **open-higgsfield-ai** | Multi-model image + video generation studio | Open source UI, in `apps/`; uses a Kie.ai key |
 

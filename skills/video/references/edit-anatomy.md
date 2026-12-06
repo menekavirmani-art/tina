@@ -17,6 +17,7 @@ Don't use it to copy someone's actual creative — this extracts the *editing gr
 You cannot decompose an edit from a description of it. Get the frames and the timing:
 
 - **watch-video** (visual or multimodal mode) — extracts the transcript *and* samples frames at the cut points, so you can read on-screen text, caption style, and shot changes. This is the primary tool.
+- **Claude Eyes** — local alternative that indexes the video once, then measures it: `eyes dna` gives cuts/min, shot-length mix, hook pacing, caption position and style, and loudness as numbers, and `eyes compare` checks your finished edit against the reference. See [claude-eyes.md](../../../tools/integrations/claude-eyes.md).
 - **social-fetch** — pull the post for the caption, engagement, and the media URL when the reference is a specific tweet/Reel/TikTok.
 - Screenshots of key frames also work if the user supplies them — you need the visual, not just the words.
 
