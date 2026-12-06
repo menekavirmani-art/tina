@@ -5,7 +5,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | Skill | Version | Last Updated |
 |-------|---------|--------------|
 | ab-testing | 2.0.0 | 2026-05-05 |
-| ad-creative | 2.8.2 | 2026-12-06 |
+| ad-creative | 2.8.3 | 2026-12-06 |
 | ai-seo | 2.2.0 | 2026-07-09 |
 | analytics | 2.0.1 | 2026-07-22 |
 | aso | 2.0.0 | 2026-05-05 |
@@ -52,7 +52,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | site-architecture | 2.0.0 | 2026-05-05 |
 | sms | 1.0.0 | 2026-05-21 |
 | social | 2.2.2 | 2026-12-06 |
-| video | 2.1.2 | 2026-12-06 |
+| video | 2.1.3 | 2026-12-06 |
 
 ## Recent Changes
 
@@ -60,6 +60,10 @@ Current versions of all skills. Agents can compare against local versions to che
 
 - Added `tools/clis/graphify.js` — a zero-dependency local CLI that turns CSV/JSON data into SVG charts (bar, line, pie, sparkline), with grouped/multi-series support via `--series`, light/dark themes, and custom color palettes. Unlike the other CLIs it wraps no external API — no account or credentials needed. New `tools/integrations/graphify.md` guide, new "Data Visualization" category in `tools/REGISTRY.md`.
 - Added `tools/integrations/flick.md` for Flick (flick.social) — Instagram/TikTok hashtag research, tracking, scheduling, and AI captions. No public developer API, so this is a documentation-only entry (like `sparktoro`) guiding agents through the web app rather than a CLI/API wrapper. Added to the `Social Media` category in `tools/REGISTRY.md`.
+### 2.10.5 (2026-12-06)
+
+- **video** (2.1.2 → 2.1.3), **ad-creative** (2.8.2 → 2.8.3): point to **Local VoiceMode LLM** ([groxaxo/Local-VoiceMode-LLM](https://github.com/groxaxo/Local-VoiceMode-LLM)), a local "ears and mouth" speech layer for agents: Supertonic text-to-speech and Parakeet speech-to-text on CPU behind OpenAI-compatible endpoints, plus a `talk` skill. Added to the video Tool Integrations table and the ad-creative voice tools table (`references/generative-tools.md`) for free, private draft voiceovers. New `tools/integrations/local-voicemode-llm.md` with tested round-trip results, including two caveats found in testing: its `talk` skill defaults to xAI cloud (set `STT_ENGINE=local` for private use), and its STT endpoint hallucinates on 44.1 kHz files (resample to 16 kHz). REGISTRY entries added.
+
 ### 2.10.4 (2026-12-06)
 
 - **video** (2.1.1 → 2.1.2), **ad-creative** (2.8.1 → 2.8.2), **social** (2.2.1 → 2.2.2): point to **Claude Eyes** ([moritzkremb/claude-eyes](https://github.com/moritzkremb/claude-eyes), MIT), a local tool that lets agents watch video: index once, then search what was said or shown, crop frames, and measure "editing DNA" (cuts/min, shot lengths, hook pacing, captions, loudness). It joins watch-video as a way to pull a reference in the viral-edit reverse-engineering workflow (`references/edit-anatomy.md`), and backs competitor-ad study and long-form clip finding. New `tools/integrations/claude-eyes.md` (tested on a 4-shot ad: all cuts and on-screen text found) and REGISTRY entries. Also collapses the duplicate `version` keys in `plugin.json` and `marketplace.json`.

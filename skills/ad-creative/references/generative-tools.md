@@ -432,6 +432,7 @@ cd voicebox && make setup && make dev
 | **Murf AI** | Non-technical teams | Browser-based studio, 200+ voices | [murf.ai](https://murf.ai/) |
 | **Google Cloud TTS** | Google ecosystem, scale | 220+ voices, 40+ languages, enterprise SLAs | [Google TTS](https://cloud.google.com/text-to-speech) |
 | **Amazon Polly** | AWS ecosystem, cost | Neural voices, SSML control, cheap at volume | [Amazon Polly](https://aws.amazon.com/polly/) |
+| **Local VoiceMode LLM** | Free local draft voiceovers + transcription | CPU-only Supertonic TTS and Parakeet STT behind OpenAI-compatible endpoints; open source | [local-voicemode-llm.md](../../../tools/integrations/local-voicemode-llm.md) |
 
 ---
 

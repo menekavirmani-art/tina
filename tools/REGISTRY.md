@@ -96,6 +96,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | wistia | Video | ✓ | - | [✓](clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
 | heygen | Video | ✓ | ✓ | - | ✓ | [heygen.md](integrations/heygen.md) |
 | claude-eyes | Video | - | - | ✓ | - | [claude-eyes.md](integrations/claude-eyes.md) |
+| local-voicemode-llm | Voice | ✓ | - | ✓ | - | [local-voicemode-llm.md](integrations/local-voicemode-llm.md) |
 | hyperframes | Video | - | - | ✓ | ✓ | [hyperframes.md](integrations/hyperframes.md) |
 | open-higgsfield-ai | Video | - | - | - | - | [open-higgsfield-ai.md](integrations/open-higgsfield-ai.md) |
 | whisper | Transcription | - | - | ✓ | ✓ | [whisper.md](integrations/whisper.md) |
@@ -310,6 +311,7 @@ Video hosting, creation, and AI generation.
 | **wistia** | Video hosting, marketing analytics | Best for marketing video hosting |
 | **heygen** | AI avatars, talking-head videos | MCP server available |
 | **claude-eyes** | Video understanding: index, search, measure editing style | Open source, runs locally |
+| **local-voicemode-llm** | Local voiceover (TTS) and transcription for agents | Open source, CPU-only, OpenAI-compatible endpoints |
 | **hyperframes** | Programmatic video from HTML/CSS | Open source, agent-native |
 | **open-higgsfield-ai** | Multi-model image + video generation studio | Open source UI, in `apps/`; uses a Kie.ai key |
 
