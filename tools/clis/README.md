@@ -12,6 +12,8 @@ Every CLI is a standalone Node.js script (Node 18+) with no `npm install` requir
 node tools/clis/ahrefs.js backlinks list --target example.com
 ```
 
+> `graphify.js` is the one exception: it doesn't call an API. It's a zero-dependency local tool that turns CSV/JSON data into SVG charts (bar, line, pie, sparkline) for reports and dashboards — no credentials needed.
+
 ### Option 2: Symlink for global access
 
 ```bash
@@ -39,6 +41,7 @@ Every CLI reads credentials from environment variables:
 | `activecampaign` | `ACTIVECAMPAIGN_API_KEY`, `ACTIVECAMPAIGN_API_URL` |
 | `adobe-analytics` | `ADOBE_ACCESS_TOKEN`, `ADOBE_CLIENT_ID`, `ADOBE_COMPANY_ID` |
 | `ahrefs` | `AHREFS_API_KEY` |
+| `appflowy` | `APPFLOWY_BASE_URL`, `APPFLOWY_TOKEN` or `APPFLOWY_EMAIL` + `APPFLOWY_PASSWORD` |
 | `amplitude` | `AMPLITUDE_API_KEY`, `AMPLITUDE_SECRET_KEY` |
 | `apollo` | `APOLLO_API_KEY` |
 | `beehiiv` | `BEEHIIV_API_KEY` |
@@ -131,6 +134,19 @@ semrush keywords overview --phrase "saas marketing" --database us > keywords.jso
 DOMAINS=$(rewardful affiliates list | jq -r '.data[].email')
 ```
 
+`graphify` is the exception — it writes an SVG chart (to `--out <file>` or stdout), not JSON, since the chart itself is the output. Pass `--out` to also get a JSON confirmation with the file path and row count.
+
+```bash
+# Grouped bar chart from a CSV, colored by the "channel" column
+graphify bar --data spend.csv --x month --y spend --series channel --title "Spend by Channel" --out chart.svg
+
+# Pie chart from JSON piped over stdin
+cat mix.json | graphify pie --label channel --value spend --out mix.svg
+
+# Sparkline for a KPI tile
+graphify sparkline --data revenue.csv --y value --out spark.svg
+```
+
 ## Available CLIs
 
 | CLI | Category | Tool |
@@ -139,6 +155,7 @@ DOMAINS=$(rewardful affiliates list | jq -r '.data[].email')
 | `adobe-analytics.js` | Analytics | [Adobe Analytics](https://business.adobe.com/products/analytics) |
 | `ahrefs.js` | SEO | [Ahrefs](https://ahrefs.com) |
 | `amplitude.js` | Analytics | [Amplitude](https://amplitude.com) |
+| `appflowy.js` | Workspace & Docs (also an MCP server: `appflowy.js mcp`) | [AppFlowy](https://appflowy.com) |
 | `apollo.js` | Data Enrichment | [Apollo.io](https://apollo.io) |
 | `beehiiv.js` | Newsletter | [Beehiiv](https://beehiiv.com) |
 | `brevo.js` | Email/SMS | [Brevo](https://brevo.com) |
@@ -154,6 +171,7 @@ DOMAINS=$(rewardful affiliates list | jq -r '.data[].email')
 | `ga4.js` | Analytics | [Google Analytics 4](https://analytics.google.com) |
 | `google-ads.js` | Ads | [Google Ads](https://ads.google.com) |
 | `google-search-console.js` | SEO | [Google Search Console](https://search.google.com/search-console) |
+| `graphify.js` | Data Viz | Local — no API |
 | `hotjar.js` | CRO | [Hotjar](https://hotjar.com) |
 | `hunter.js` | Email Outreach | [Hunter.io](https://hunter.io) |
 | `instantly.js` | Email Outreach | [Instantly.ai](https://instantly.ai) |

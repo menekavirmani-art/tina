@@ -5,6 +5,8 @@
 
 SKILLS_DIR="skills"
 SKILLS_REF_DIR="/tmp/agentskills/skills-ref"
+# Resolved before any cd: a relative $0 stops pointing at this script once we leave its directory
+REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "🔍 Validating Skills Using Official skills-ref Library"
 echo "========================================================"
@@ -38,8 +40,8 @@ fi
 # Activate the virtual environment
 source "$SKILLS_REF_DIR/.venv/bin/activate"
 
-# Return to the original directory
-cd "$(dirname "$0")"
+# Return to the repository root
+cd "$REPO_DIR"
 
 # Track results
 PASSED=0

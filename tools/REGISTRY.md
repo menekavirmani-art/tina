@@ -73,6 +73,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | linkedin-ads | Ads | ✓ | - | [✓](clis/linkedin-ads.js) | - | [linkedin-ads.md](integrations/linkedin-ads.md) |
 | tiktok-ads | Ads | ✓ | - | [✓](clis/tiktok-ads.js) | ✓ | [tiktok-ads.md](integrations/tiktok-ads.md) |
 | zapier | Automation | ✓ | ✓ | [✓](clis/zapier.js) | ✓ | [zapier.md](integrations/zapier.md) |
+| n8n | Automation | ✓ | ✓ | ✓ | - | [n8n.md](integrations/n8n.md) |
 | hotjar | CRO | ✓ | - | [✓](clis/hotjar.js) | - | [hotjar.md](integrations/hotjar.md) |
 | optimizely | A/B Testing | ✓ | - | [✓](clis/optimizely.js) | ✓ | [optimizely.md](integrations/optimizely.md) |
 | calendly | Scheduling | ✓ | - | [✓](clis/calendly.js) | - | [calendly.md](integrations/calendly.md) |
@@ -91,10 +92,13 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | gong | Revenue Intelligence | ✓ | - | - | - | [gong.md](integrations/gong.md) |
 | airops | AI Content | ✓ | - | [✓](clis/airops.js) | - | [airops.md](integrations/airops.md) |
 | buffer | Social | ✓ | - | [✓](clis/buffer.js) | - | [buffer.md](integrations/buffer.md) |
+| flick | Social | - | - | - | - | [flick.md](integrations/flick.md) |
 | wistia | Video | ✓ | - | [✓](clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
 | heygen | Video | ✓ | ✓ | - | ✓ | [heygen.md](integrations/heygen.md) |
 | hyperframes | Video | - | - | ✓ | ✓ | [hyperframes.md](integrations/hyperframes.md) |
 | open-higgsfield-ai | Video | - | - | - | - | [open-higgsfield-ai.md](integrations/open-higgsfield-ai.md) |
+| whisper | Transcription | - | - | ✓ | ✓ | [whisper.md](integrations/whisper.md) |
+| appflowy | Workspace & Docs | ✓ | ✓ | [✓](clis/appflowy.js) | - | [appflowy.md](integrations/appflowy.md) |
 | trustpilot | Reviews | ✓ | - | [✓](clis/trustpilot.js) | - | [trustpilot.md](integrations/trustpilot.md) |
 | g2 | Reviews | ✓ | - | [✓](clis/g2.js) | - | [g2.md](integrations/g2.md) |
 | onesignal | Push | ✓ | - | [✓](clis/onesignal.js) | ✓ | [onesignal.md](integrations/onesignal.md) |
@@ -108,6 +112,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | strapi | Headless CMS | ✓ | - | ✓ | ✓ | [strapi.md](integrations/strapi.md) |
 | composio | Integration Layer | ✓ | ✓ | ✓ | ✓ | [composio.md](integrations/composio.md) |
 | cogny | Integration Layer | - | ✓ | - | - | [cogny.md](integrations/cogny.md) |
+| graphify | Data Visualization | - | - | [✓](clis/graphify.js) | - | [graphify.md](integrations/graphify.md) |
 
 ---
 
@@ -238,8 +243,9 @@ Workflow automation and integration platforms.
 | Tool | Best For | MCP Available |
 |------|----------|:-------------:|
 | **zapier** | No-code integrations + SDK for 8,000+ apps | ✓ |
+| **n8n** | Self-hosted workflow automation, custom nodes | ✓ |
 
-**Agent recommendation**: Zapier SDK for agents that need to interact with any app directly. Zaps for always-on automations.
+**Agent recommendation**: Zapier SDK for agents that need to interact with any app directly. Zaps for always-on automations. n8n for self-hosted/customizable workflows or when agents need direct MCP access to a running instance.
 
 ### CRO & A/B Testing
 
@@ -290,8 +296,9 @@ Social media scheduling, management, and analytics.
 | Tool | Best For | Notes |
 |------|----------|-------|
 | **buffer** | Social scheduling, analytics | Multi-platform |
+| **flick** | Instagram/TikTok hashtag research, tracking, AI captions | No public API — web/app only |
 
-**Agent recommendation**: Buffer for scheduling and analytics across social platforms.
+**Agent recommendation**: Buffer for scheduling and analytics across social platforms with API access. Flick for Instagram/TikTok hashtag research and tracking — no API, so guide the user through the web app rather than automating it.
 
 ### Video
 
@@ -536,6 +543,7 @@ These tools have Model Context Protocol servers available, enabling direct agent
 - **google-ads** - Ad campaign management
 - **resend** - Transactional email sending
 - **zapier** - Workflow automation + SDK for 8,000+ app integrations
+- **n8n** - Self-hostable workflow automation, custom nodes
 - **zoominfo** - B2B contacts and intent data
 - **clay** - Data enrichment and outbound automation
 - **supermetrics** - Cross-platform marketing data
@@ -546,6 +554,31 @@ These tools have Model Context Protocol servers available, enabling direct agent
 - **exa** - AI-powered web search for LLMs and agents
 
 To use MCP tools, ensure the appropriate MCP server is configured in your environment.
+
+### Data Visualization
+
+Turn campaign data into charts for reports, dashboards, and decks.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **graphify** | Bar, line, pie, and sparkline SVG charts from CSV/JSON | Zero-dependency CLI, no API key or account needed |
+
+**Agent recommendation**: Use graphify to render any CLI/API tool's tabular output (spend by channel, traffic trends, funnel breakdowns) straight into an SVG chart for a report — no external charting service required.
+### Transcription
+
+Speech-to-text for interviews, calls, podcasts and video captions.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **whisper** | Local transcription, captions, translation | Open source (MIT), in `apps/`; runs offline, no API key |
+
+### Workspace & Docs
+
+Docs, wikis, and databases for plans, briefs, and content calendars.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **appflowy** | Self-hostable docs + databases (Notion alternative) | Open source (AGPL-3.0), source in `apps/`; MCP server via `clis/appflowy.js mcp` |
 
 ### Composio Integration
 
