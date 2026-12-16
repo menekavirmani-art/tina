@@ -78,5 +78,14 @@
     "postcss": "^8.5.34",
     "tailwindcss": "^4.1.18",
     "vite": "^8.3.8"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.35"
+    },
+    "tar": "^8.1.9",
+    "semver@^7": "^7.8.6",
+    "minimatch@^9 || ^10": "^11.0.13",
+    "node-gyp": "^13.2.0"
   }
 }
